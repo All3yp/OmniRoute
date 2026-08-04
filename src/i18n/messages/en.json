@@ -5629,6 +5629,8 @@
     "zedImportNetworkError": "Zed Import Network Error",
     "zedImportNone": "Zed Import None",
     "zedImportSuccess": "Imported {credentials} credential(s) from Zed for {providers} provider(s)",
+    "zedSelectCredentials": "Select credentials to import:",
+    "zedImportSelected": "Import Selected",
     "zedImporting": "Importing…",
     "zedNoCredentials": "No Zed credentials found in the keychain",
     "zedUnsupportedCredentials": "Found {count} keychain credential(s), but none matched supported providers",
@@ -7613,7 +7615,42 @@
     "enableCredentialRedaction": "Enable credential redaction",
     "enableCredentialRedactionDesc": "Scrubs API keys, tokens, private keys, and JWTs from messages, tool calls, and responses.",
     "pricingAutoSyncDisabled": "Automatic Sync Disabled",
-    "pricingAutoSyncEnabled": "Automatic Sync Enabled"
+    "pricingAutoSyncEnabled": "Automatic Sync Enabled",
+    "settingsSidebarTitle": "Sidebar Customization",
+    "settingsSidebarDesc": "Control which items appear in the sidebar and their order",
+    "sidebarPresets": "Presets",
+    "sidebarPresetsDesc": "Start from a role-based layout. Any change after applying a preset switches to Custom.",
+    "activePresetLabel": "Active:",
+    "presetCustom": "Custom",
+    "presetAll": "All",
+    "presetAllDesc": "Show everything",
+    "presetMinimal": "Minimal",
+    "presetMinimalDesc": "Core pages only",
+    "presetDeveloper": "Developer",
+    "presetDeveloperDesc": "Dev & proxy tools",
+    "presetAdmin": "Admin",
+    "presetAdminDesc": "Monitoring & audit",
+    "presetConfirmWarning": "Applying the selected preset will replace your current visibility and order settings.",
+    "cancelLabel": "Cancel",
+    "applyLabel": "Apply",
+    "sidebarOrder": "Visibility & Order",
+    "sidebarOrderDesc": "Toggle items on/off and drag to reorder sections and their entries.",
+    "resetDefault": "Reset to default",
+    "sidebarVisibilityHint": "A sidebar section hides automatically when all of its entries are hidden",
+    "sidebarFooterTitle": "Sidebar Footer & System Actions",
+    "sidebarFooterDesc": "Configure quick-action icons in the sidebar footer or run system actions.",
+    "hideSidebarSync": "Hide Sync",
+    "hideSidebarSyncDesc": "Remove Cloud Sync status from footer",
+    "hideSidebarRestart": "Hide Restart",
+    "hideSidebarRestartDesc": "Remove restart button from footer",
+    "hideSidebarShutdown": "Hide Shutdown",
+    "hideSidebarShutdownDesc": "Remove shutdown button from footer",
+    "restartServer": "Restart Server",
+    "shutdownServer": "Shutdown Server",
+    "confirmRestart": "Do you really want to restart the local server?",
+    "confirmShutdown": "Do you really want to shut down the server?",
+    "restartingServer": "Restarting local server... Page will reload.",
+    "serverShutdown": "Server shut down."
   },
   "contextRtk": {
     "title": "RTK Engine",
@@ -11849,7 +11886,7 @@
         "description": "After provider-model synchronization, regenerate ~/.codex/*.config.toml profiles from the live catalog. This never changes the active or default Codex configuration and is off by default."
       },
       "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
-        "description": "After provider-model synchronization, regenerate ~/.claude/profiles/<name>/settings.json profiles from the live catalog. This never changes the active or default Claude configuration and is off by default."
+        "description": "After provider-model synchronization, regenerate ~/.claude/profiles/[name]/settings.json profiles from the live catalog. This never changes the active or default Claude configuration and is off by default."
       },
       "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Disable the local instance health-check endpoint."

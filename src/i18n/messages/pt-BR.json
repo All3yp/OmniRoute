@@ -1119,6 +1119,7 @@
     "runtime": "Runtime",
     "consoleLogs": "Console Logs",
     "logsTimeline": "Timeline",
+    "logsTimelineSubtitle": "__MISSING__:Visual request timeline",
     "globalRouting": "Global Routing",
     "mitmProxy": "MITM Proxy",
     "oneProxy": "1Proxy",
@@ -1164,7 +1165,6 @@
     "logsSubtitle": "Logs da aplicação",
     "logsProxySubtitle": "Logs de tráfego do proxy",
     "consoleLogsSubtitle": "Saída do console",
-    "logsTimelineSubtitle": "__MISSING__:Visual request timeline",
     "logsActivitySubtitle": "Log de atividade do usuário",
     "healthSubtitle": "Verificação de saúde do sistema",
     "costsPricingSubtitle": "Regras de preço por modelo",
@@ -2511,6 +2511,14 @@
       "auto": "Auto",
       "always": "Sempre"
     },
+    "ccDiscoveryInfoButton": "__MISSING__:How to enable discovery in Claude Code",
+    "ccDiscoveryInfoTooltip": "__MISSING__:Advertise non-Claude models under claude/&lt;provider&gt;/&lt;model&gt; mirror ids so Claude Code's gateway model discovery can list them. Doubles catalog entries for all clients when enabled globally.",
+    "ccDiscoveryInfoLink": "__MISSING__:Open Feature Flags",
+    "ccOnboardingTitle": "settings.json para descoberta de modelos pelo gateway",
+    "ccOnboardingCopy": "Copiar",
+    "ccOnboardingCopied": "Copiado",
+    "ccOnboardingKeyPlaceholder": "<sua chave de API do OmniRoute>",
+    "ccOnboardingWindowNote": "O Claude Code assume uma janela de contexto de 200K para qualquer id de modelo que ele não reconhece. Para um modelo com janela real diferente, acrescente CLAUDE_CODE_AUTO_COMPACT_WINDOW logo abaixo para a compactação automática não disparar cedo demais.",
     "failedSave": "Falha ao salvar",
     "profileSyncTitle": "Sincronização automática de perfil da CLI",
     "profileSyncDescription": "Após a sincronização dos modelos do provedor, regenera automaticamente os perfis de ferramentas da CLI a partir do catálogo ativo. Desativado por padrão — apenas os arquivos de perfil são gravados; a configuração ativa/padrão nunca é alterada.",
@@ -2967,15 +2975,7 @@
     "copilotPasteInto": "Cole em:",
     "copilotReloadInstruction": "Em seguida, recarregue o VS Code e defina a chave de API no prompt de entrada.",
     "wireApiChatCompletions": "Conclusões de bate-papo (/chat/completions)",
-    "wireApiResponses": "API de respostas (/respostas)",
-    "ccDiscoveryInfoButton": "__MISSING__:How to enable discovery in Claude Code",
-    "ccDiscoveryInfoTooltip": "__MISSING__:Advertise non-Claude models under claude/&lt;provider&gt;/&lt;model&gt; mirror ids so Claude Code's gateway model discovery can list them. Doubles catalog entries for all clients when enabled globally.",
-    "ccDiscoveryInfoLink": "__MISSING__:Open Feature Flags",
-    "ccOnboardingTitle": "settings.json para descoberta de modelos pelo gateway",
-    "ccOnboardingCopy": "Copiar",
-    "ccOnboardingCopied": "Copiado",
-    "ccOnboardingKeyPlaceholder": "<sua chave de API do OmniRoute>",
-    "ccOnboardingWindowNote": "O Claude Code assume uma janela de contexto de 200K para qualquer id de modelo que ele não reconhece. Para um modelo com janela real diferente, acrescente CLAUDE_CODE_AUTO_COMPACT_WINDOW logo abaixo para a compactação automática não disparar cedo demais."
+    "wireApiResponses": "API de respostas (/respostas)"
   },
   "combos": {
     "title": "Combos",
@@ -5197,6 +5197,18 @@
     "interceptFetchHint": "Reescreve chamadas nativas de web_fetch para /v1/web/fetch da OmniRoute.",
     "interceptionLoadError": "Falha ao carregar configuração de interceptação: {error}",
     "interceptionSaveError": "Falha ao salvar configuração de interceptação: {error}",
+    "ccAliasSectionTitle": "__MISSING__:Expose in Claude Code (claude/…)",
+    "ccAliasSectionHint": "__MISSING__:Advertise this provider's models under claude/&lt;provider&gt;/&lt;model&gt; mirror ids so Claude Code's gateway model discovery can list them. Off by default — enabling this doubles catalog entries for all clients.",
+    "ccAliasProviderLevelLabel": "__MISSING__:Provider default",
+    "ccAliasModelOverridesLabel": "__MISSING__:Per-model overrides",
+    "ccAliasModelOverrideAriaLabel": "__MISSING__:Override for {modelId}",
+    "ccAliasStateInherit": "__MISSING__:Inherit",
+    "ccAliasStateOn": "__MISSING__:On",
+    "ccAliasStateOff": "__MISSING__:Off",
+    "ccAliasAddModelPlaceholder": "__MISSING__:Model id (e.g. gpt-4o)",
+    "ccAliasAddModelButton": "__MISSING__:Add override",
+    "ccAliasLoadError": "__MISSING__:Failed to load discovery-alias settings: {error}",
+    "ccAliasSaveError": "__MISSING__:Failed to save discovery-alias setting: {error}",
     "compatUpstreamHeadersLabel": "Extra upstream headers",
     "compatUpstreamHeadersHint": "High-privilege setting — same trust level as editing provider API credentials; only trusted admins should use it. Merged after OmniRoute adds auth from the provider API key. If a custom header uses the same name as an existing one (e.g. Authorization), your value fully replaces the auto-generated header (including the Bearer token) — the upstream only sees what you typed, not the key from settings. Misconfiguration can cause 401 or broken upstream auth. One row per header (e.g. extra Authentication for some gateways). Hover or focus the value to preview. Saves on blur, outside click, or closing this panel.",
     "compatUpstreamHeaderName": "Header name",
@@ -5611,13 +5623,15 @@
     "importGrokAuth": "Importar autenticação do Grok Build",
     "zedImportTitle": "Importar do chaveiro do Zed",
     "zedImportDescription": "Descubra credenciais de provedores de IA (OpenAI, Anthropic, Google, Mistral, xAI) armazenadas pelo Zed IDE no chaveiro do SO e importe-as como conexões. O Zed IDE deve estar instalado nesta máquina.",
-    "zedImportButton": "__MISSING__:Import from Zed",
-    "zedImportFailed": "__MISSING__:Zed import failed",
+    "zedImportButton": "Importar do Zed",
+    "zedImportFailed": "Falha ao importar do Zed",
     "zedImportHint": "Importar credenciais do Zed IDE",
     "zedImportNetworkError": "Erro de rede ao tentar importar do Zed.",
     "zedImportNone": "Nenhuma credencial OAuth suportada encontrada no Zed IDE.",
-    "zedImportSuccess": "__MISSING__:Imported {credentials} credential(s) from Zed for {providers} provider(s)",
-    "zedImporting": "__MISSING__:Importing…",
+    "zedImportSuccess": "Importada(s) {credentials} credencial(is) do Zed para {providers} provedor(es)",
+    "zedSelectCredentials": "Selecione as credenciais para importar:",
+    "zedImportSelected": "Importar Selecionadas",
+    "zedImporting": "Importando…",
     "zedNoCredentials": "Nenhuma credencial do Zed encontrada no chaveiro",
     "zedUnsupportedCredentials": "Encontrada(s) {count} credencial(is) no chaveiro, mas nenhuma correspondeu aos provedores suportados",
     "zedManualTitle": "Importação manual de token",
@@ -6015,7 +6029,8 @@
     "ccAliasAddModelPlaceholder": "__MISSING__:Model id (e.g. gpt-4o)",
     "ccAliasAddModelButton": "__MISSING__:Add override",
     "ccAliasLoadError": "__MISSING__:Failed to load discovery-alias settings: {error}",
-    "ccAliasSaveError": "__MISSING__:Failed to save discovery-alias setting: {error}"
+    "ccAliasSaveError": "__MISSING__:Failed to save discovery-alias setting: {error}",
+    "kimiPartnerLinkNote": "Link de parceiro — apoia o OmniRoute sem custo extra para você"
   },
   "settings": {
     "title": "Configurações",
@@ -7613,7 +7628,42 @@
     "enableCredentialRedaction": "Ativar ocultação de credenciais",
     "enableCredentialRedactionDesc": "Remove chaves de API, tokens, chaves privadas e JWTs de mensagens, chamadas de ferramentas e respostas.",
     "pricingAutoSyncDisabled": "Sincronização automática desativada",
-    "pricingAutoSyncEnabled": "Sincronização automática ativada"
+    "pricingAutoSyncEnabled": "Sincronização automática ativada",
+    "settingsSidebarTitle": "Customização da Barra Lateral",
+    "settingsSidebarDesc": "Controle quais itens aparecem na barra lateral e sua ordem",
+    "sidebarPresets": "Presets",
+    "sidebarPresetsDesc": "Comece a partir de um layout baseado em função. Qualquer alteração após aplicar um preset muda para Personalizado.",
+    "activePresetLabel": "Ativo:",
+    "presetCustom": "Personalizado",
+    "presetAll": "Todos",
+    "presetAllDesc": "Mostrar tudo",
+    "presetMinimal": "Mínimo",
+    "presetMinimalDesc": "Apenas páginas principais",
+    "presetDeveloper": "Desenvolvedor",
+    "presetDeveloperDesc": "Ferramentas de dev & proxy",
+    "presetAdmin": "Admin",
+    "presetAdminDesc": "Monitoramento & auditoria",
+    "presetConfirmWarning": "Aplicar o preset selecionado substituirá suas configurações atuais de visibilidade e ordenação.",
+    "cancelLabel": "Cancelar",
+    "applyLabel": "Aplicar",
+    "sidebarOrder": "Visibilidade & Ordem",
+    "sidebarOrderDesc": "Ative/desative itens e arraste para reordenar seções e suas entradas.",
+    "resetDefault": "Redefinir para o padrão",
+    "sidebarVisibilityHint": "Uma seção da barra lateral se esconde automaticamente quando todas as suas entradas estão ocultas",
+    "sidebarFooterTitle": "Opções do Rodapé da Sidebar & Ações do Sistema",
+    "sidebarFooterDesc": "Configure quais ícones de ação rápida exibir no rodapé da barra lateral ou execute ações de sistema diretamente por aqui.",
+    "hideSidebarSync": "Ocultar Sincronização",
+    "hideSidebarSyncDesc": "Remove o status de Cloud Sync do rodapé",
+    "hideSidebarRestart": "Ocultar Reiniciar",
+    "hideSidebarRestartDesc": "Remove o botão de reiniciar do rodapé",
+    "hideSidebarShutdown": "Ocultar Desligar",
+    "hideSidebarShutdownDesc": "Remove o botão de desligar do rodapé",
+    "restartServer": "Reiniciar Servidor",
+    "shutdownServer": "Desligar Servidor",
+    "confirmRestart": "Deseja realmente reiniciar o servidor local?",
+    "confirmShutdown": "Deseja realmente desligar o servidor?",
+    "restartingServer": "Reiniciando servidor local... A página será atualizada.",
+    "serverShutdown": "Servidor desligado."
   },
   "contextRtk": {
     "title": "Motor RTK",
@@ -11703,6 +11753,7 @@
     "danger": "Perigo",
     "requiresRestart": "Requer reinicialização",
     "source": "Origem",
+    "ccDiscoveryAliasesEnvWarning": "__MISSING__:Active via environment variable (EXPOSE_CC_DISCOVERY_ALIASES) — this overrides any dashboard toggle below.",
     "resetFlag": "Redefinir {label} para o padrão",
     "reset": "Redefinir",
     "loadFailed": "Falha ao carregar as feature flags",
@@ -11848,7 +11899,7 @@
         "description": "Após a sincronização do provedor-modelo, regenerar os perfis ~/.codex/*.config.toml a partir do catálogo ativo. Isso nunca altera a configuração ativa ou padrão do Codex e fica desativado por padrão."
       },
       "OMNIROUTE_AUTO_SYNC_CLAUDE_PROFILES": {
-        "description": "Após a sincronização do provedor-modelo, regenerar os perfis ~/.claude/profiles/<name>/settings.json a partir do catálogo ativo. Isso nunca altera a configuração ativa ou padrão do Claude e fica desativado por padrão."
+        "description": "Após a sincronização do provedor-modelo, regenerar os perfis ~/.claude/profiles/[name]/settings.json a partir do catálogo ativo. Isso nunca altera a configuração ativa ou padrão do Claude e fica desativado por padrão."
       },
       "OMNIROUTE_DISABLE_LOCAL_HEALTHCHECK": {
         "description": "Desativar o endpoint de verificação de integridade da instância local."
@@ -11859,8 +11910,7 @@
       "SKILLS_SANDBOX_NETWORK_ENABLED": {
         "description": "Habilitar acesso à rede no sandbox de habilidades."
       }
-    },
-    "ccDiscoveryAliasesEnvWarning": "__MISSING__:Active via environment variable (EXPOSE_CC_DISCOVERY_ALIASES) — this overrides any dashboard toggle below."
+    }
   },
   "comboControl": {
     "title": "Central de Controle de Combos",
